@@ -1,8 +1,7 @@
 ## LangGrasp: Leveraging Fine-Tuned LLMs for Language Interactive  Robot Grasping with Ambiguous Instructions
 
 ## Video
-[![LangGrasp: Leveraging Fine-Tuned LLMs for Language Interactive Robot Grasping with Ambiguous Instructions](https://img.youtube.com/vi/qX2jbXbaZb0/maxresdefault.jpg)](https://youtu.be/qX2jbXbaZb0 "LangGrasp: Leveraging Fine-Tuned LLMs for Language Interactive Robot Grasping with Ambiguous Instructions")
-
+[![LangGrasp: Leveraging Fine-Tuned LLMs for Language Interactive Robot Grasping with Ambiguous Instructions](https://img.youtube.com/vi/qX2jbXbaZb0/maxresdefault.jpg)](https://www.bilibili.com/video/BV1HKWtzxEwY/?share_source=copy_web&vd_source=ae4b8e0dee89cb5abaca5c984ed659f3 "LangGrasp: Leveraging Fine-Tuned LLMs for Language Interactive Robot Grasping with Ambiguous Instructions")
 
 
 ## LangGrasp
